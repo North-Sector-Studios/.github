@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="North Sector Studios">
+<img src="banner.svg" width="100%" alt="North Sector Studios. Redefining the Virtual Battlefield.">
 
 We are an independent studio from Poland. We make software, mods and server tools for Arma, and we build them for the person who has to get the server running before everybody joins.
 
