@@ -22,8 +22,6 @@ It speaks 10 languages, is written in Rust and is free software under GPL-3.0. *
 
 **VALKYRIE website** has a guide to every screen of the program, from the first server to headless clients.
 
-**VALKYRIE bot** runs our Discord: it announces new versions and hands test builds to the people who try them first.
-
 ## Who we are
 
 North Sector Studios was founded by [sn4jp3r](https://github.com/sn4jp3r) and [ShadOw](https://github.com/IShadOwc).
